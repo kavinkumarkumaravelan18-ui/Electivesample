@@ -3,7 +3,7 @@
 class SampleProgram {
 
 // Method to add two numbers
-Public static int add(int a, int b) {
+public static int add(int a, int b) {
 return a + b;
 }
 
